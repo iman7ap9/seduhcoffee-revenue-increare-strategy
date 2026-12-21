@@ -1,4 +1,4 @@
-# Revenue Increase Strategy in FMCG Industry
+# Data Analytic Project - Revenue Increase Strategy in FMCG Industry
 
 ![Dashboard Preview](power bi dashboard/Dashboard overview.png)
 
