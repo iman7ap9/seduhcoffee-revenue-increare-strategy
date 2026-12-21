@@ -1,4 +1,4 @@
-# Project Title (Revenue Increase Strategy in FMCG Industry)
+# Revenue Increase Strategy in FMCG Industry
 
 ![Dashboard Preview](power bi dashboard/Dashboard overview.png)
 
