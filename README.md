@@ -1,2 +1,22 @@
-# seduhcoffee-revenue-increare-strategy
+# Project Title (Revenue Increase Strategy in FMCG Industry)
+
+![Dashboard Preview](power bi dashboard/Dashboard overview.png)
+
+> **Live Dashboard:** [View Interactive Dashboard on Power BI (require sign in)](https://app.powerbi.com/groups/me/reports/15aac824-a1e7-4bf9-a5fa-cf7fd690d8e2?ctid=378ad567-6719-4e38-a292-81b176a43f05&pbi_source=linkShare&noSignUpCheck=1)
+
+## Project Overview & Business Problem
 Seduh Coffee, a specialty coffee brand selling directly to customers (D2C), aims to increase revenue by 32% by 2026 without increasing advertising costs proportionally. The analysis concentrates on determining product and category priorities, discount performance, sales patterns, and customer segmentation.
+
+## Tools & Tech Stack
+* **SQL** (CTEs, data filtering, aggregations)
+* **Python** (`pandas`, `numpy`, `matplotlib` / `seaborn` for RFM modeling)
+* **Excel** (data clenaning, PivotTables, regression, validation checks)
+* **Power BI** (interactive dashboard)
+
+## Repository Structure
+```text
+├── data cleaning/          # Sample / cleaned datasets
+├── notebooks/     # Jupyter notebooks (.ipynb)
+├── data processing/       # Excel (xlsx), SQL queries (.sql)
+├── power bi dashboard/        # Exported dashboard
+└── README.md      # Project documentation
