@@ -15,8 +15,9 @@ Seduh Coffee, a specialty coffee brand selling directly to customers (D2C), aims
 
 ## Repository Structure
 ```text
-├── data cleaning/          # Sample / cleaned datasets
-├── notebooks/     # Jupyter notebooks (.ipynb)
-├── data processing/       # Excel (xlsx), SQL queries (.sql)
+├── data cleaning/          # data_bersih_Seduh-Coffee (.xlsx) 
+├── notebooks/     # RFM_Seduh_Coffee (.ipynb)
+├── data processing/       # EDA Exploratory Data Analysis (.xlsx)
+├── data processing/SQL Analysis       # Analysis SQL Seduh Coffee (.sql)
 ├── power bi dashboard/        # Exported dashboard
 └── README.md      # Project documentation
