@@ -7,6 +7,21 @@
 ## Project Overview & Business Problem
 Seduh Coffee, a specialty coffee brand selling directly to customers (D2C), aims to increase revenue by 32% by 2026 without increasing advertising costs proportionally. The analysis concentrates on determining product and category priorities, discount performance, sales patterns, and customer segmentation.
 
+## Executive Scorecard
+
+| Key Metrics | Result | Business Significance |
+| :--- | :--- | :--- |
+| **Total Orders Analyzed** | **23,971** | Completed orders |
+| **Total Revenue** | **Rp6,780,045,400** | 2024-2025 total revenue (discounted) |
+| **Total Cost Of Goods Sold** | **Rp3,514,085,500** | total basic cost |
+| **Total Profit** | **Rp3,265,959,900** | total gross profit |
+| **Margin** | **48,17%** | 2024-2025 profit margin |
+| **Average Order Value** | **Rp,282,844** | Average value per order |
+| **Total Units Sold** | **59606** | Total units sold accross all categories |
+| **Total Customers** | **13373** | Total number of customers who have made a transaction |
+| **Discount Used** | **Rp468,708,600** | The discount amount issued |
+
+
 ## Tools & Tech Stack
 * **SQL** (CTEs, data filtering, aggregations)
 * **Python** (`pandas`, `numpy`, `matplotlib` / `seaborn` for RFM modeling)
