@@ -21,12 +21,27 @@ Seduh Coffee, a specialty coffee brand selling directly to customers (D2C), aims
 | **Total Customers** | **13373** | Total number of customers who have made a transaction |
 | **Discount Used** | **Rp468,708,600** | The discount amount issued |
 
-
 ## Tools & Tech Stack
 * **SQL** (CTEs, data filtering, aggregations)
-* **Python** (`pandas`, `numpy`, `matplotlib` / `seaborn` for RFM modeling)
+* **Python** (`pandas` for RFM modeling)
 * **Excel** (data clenaning, PivotTables, regression, validation checks)
 * **Power BI** (interactive dashboard)
+
+## Methodology & Analytical Workstreams
+### A. Channel, Products & Categories Profitability Analysis
+* Analyzing which categories and products are the most profitable, rather than just the best-selling.
+* Analyzing which sales channel (`Webstore` / `Tokopedia` / `Shopee` / `TikTok Shop`) is the most valuable after discounts.
+
+### B. Trend Analysis: Period-over-period & YoY comparisons
+* Identifying monthly revenue trends throughout 2024-2025. Focusing on revenue spike patterns during Ramadan and Harbolnas.
+
+### C. Discount Performance Analysis
+* Analyzing whether discounts actually increase profit, or merely boost volume
+
+### D. Define Clean Buyer Buckets & Customer Segmentation (RFM)
+* Determine the percentage of customers who have made only a single purchase, as well as the repeat-purchase rate.
+* Identifying which acquisition channels bring in the most valuable customers, and comparing Customer Acquisition Cost against customer value.
+* Using RFM analysis, customers are grouped into seven segments. (`Champions` , `Loyal Customers` , `Potential Loyalist` , `Need Attention`, `Need Attention` , `At Risk` , `Can't Lose Them` , `Hibernating`) 
 
 ## Repository Structure
 ```text
