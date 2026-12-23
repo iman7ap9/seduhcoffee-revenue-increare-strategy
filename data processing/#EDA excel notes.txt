@@ -1,0 +1,35 @@
+#Helping column :
+
+-Orders: revenue =[@quantity]*[@[unit_price]]*(1-[@[discount_pct]])
+
+-Orders: cogs =[@quantity]*(VLOOKUP([@[product_id]],Products[[product_id]:[unit_cost]],6))
+
+-Orders: disc_price =[@quantity]*[@[unit_price]]*[@[discount_pct]]
+
+-Orders: acquisition_channel =VLOOKUP([@[customer_id]],Customers[[customer_id]:[acquisition_channel]],9)
+
+-Orders: channel_no =IFS([@[acquisition_channel]]="Google Search","channel_1",[@[acquisition_channel]]="Instagram Ads","channel_2",[@[acquisition_channel]]="Marketplace","channel_3",[@[acquisition_channel]]="Referral","channel_4",[@[acquisition_channel]]="Organic Social","channel_5",[@[acquisition_channel]]="TikTok Ads","channel_6")
+
+-Customers: buyer_type =IFS((COUNTIFS(Orders[customer_id],[@[customer_id]],Orders[order_status],"Completed")) = 1, "One-time buyer", (COUNTIFS(Orders[customer_id],[@[customer_id]],Orders[order_status],"Completed")) >  1, "Repeat buyer", (COUNTIFS(Orders[customer_id],[@[customer_id]],Orders[order_status],"Completed")) = 0, "Not a buyer")
+
+#Power Pivot
+
+aov =divide(sum(Orders[revenue]), count(Orders[order_id]), 0 )
+
+cac =divide( sum(marketing_spend[spend_idr]), [Distinct Count of customer_id], 0 )
+
+clv =divide (sum(Orders[revenue]), DISTINCTCOUNT(Orders[customer_id]), 0 )
+
+clv:cac =divide([clv],[cac], 0)
+
+conversion_rate =divide([Distinct Count of customer_id], sum(marketing_spend[clicks]), 0)
+
+margin_pct =divide([profit], sum(Orders[revenue]), 0 )
+
+profit =sum(Orders[revenue]) - sum(Orders[cogs])
+
+recency =INT ([snapshot_date] - [Max of order_date])
+
+snapshot_date =date(2026, 1, 1)
+
+
