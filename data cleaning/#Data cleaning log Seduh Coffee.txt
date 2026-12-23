@@ -1,6 +1,6 @@
-Cleaning log Seduh Coffee
+#Cleaning log Seduh Coffee
 
-Table - Orders
+#Table - Orders
 
 - order id: duplikat data dihapus, validasi dengan highlight duplicate (conditional formatting), dan data > remove duplicates, result ; 14 data duplikat dibersihkan.
 
@@ -13,7 +13,7 @@ Table - Orders
 -city, province : dirapikan dengan =trim(proper())
 
 
-Table - Customers
+#Table - Customers
 
 -customer_id : validasi duplikat; 0 duplikat
 
@@ -26,7 +26,7 @@ Table - Customers
 
 -date : validasi format tanggal (date)
 
-Table - Products
+#Table - Products
 
 -product_id :validasi duplikat; 0 duplikat
 
@@ -36,7 +36,7 @@ Table - Products
 
 -launch_date : validasi format tanggal (date)
 
-Table - Marketing_Spend
+#Table - Marketing_Spend
 
 - month : validasi format tanggal (date)
 
