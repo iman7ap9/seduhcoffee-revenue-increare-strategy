@@ -24,7 +24,7 @@ Seduh Coffee, a specialty coffee brand selling directly to customers (D2C), aims
 ## Tools & Tech Stack
 * **SQL** (CTEs, data filtering, aggregations)
 * **Python** (`pandas` for RFM modeling)
-* **Excel** (data clenaning, PivotTables, regression, validation checks)
+* **Excel** (data clenaning, PivotTables, Power Query, regression, validation checks)
 * **Power BI** (interactive dashboard)
 
 ## Methodology & Analytical Workstreams
